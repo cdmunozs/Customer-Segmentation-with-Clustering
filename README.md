@@ -161,7 +161,7 @@ Customer Segmentation/
 
 ### Requirements
 
-Python 3.10 or later (developed with Python 3.13) and Jupyter (for example in VS Code).
+Python 3.13 or later and Jupyter Notebook.
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn scipy ipykernel
