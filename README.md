@@ -170,11 +170,12 @@ pip install pandas numpy matplotlib seaborn scikit-learn scipy ipykernel
 ### Run the notebook
 
 ```bash
-git clone (https://github.com/cdmunozs/Customer-Segmentation-with-Clustering)
+git clone https://github.com/cdmunozs/Customer-Segmentation-with-Clustering.git
 cd "Customer Segmentation"
+jupyter notebook
 ```
 
-Open `Customer Segmentation with Clustering.ipynb`, select a Python kernel with the libraries installed, and run the cells in order. The first data cell loads the file from a public link and saves a local copy in `data/`.
+Open `Customer_Segmentation_with_Clustering.ipynb`, select a Python kernel with the libraries installed, and run the cells in order. The first data cell loads the file from a public link and saves a local copy in `data/`.
 
 ---
 
