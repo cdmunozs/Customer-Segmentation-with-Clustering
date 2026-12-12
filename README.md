@@ -125,23 +125,6 @@ Segment A stays almost identical (212 of its 252 customers form the new cluster 
 
 ---
 
-## Limitations and Future Work
-
-**Limitations**
-
-- The structure is weak: silhouette scores are 0.29 or lower, and the customers form a continuous cloud. The segments are a way of cutting the data, and other reasonable choices could draw the lines differently.
-- The data only has annual spending on six categories. There is no information on margins, order frequency, time trends or why customers buy, so the business actions are hypotheses to test, not proven recommendations.
-- The two-segment solution partly restates the known sales channel (ARI 0.514 with `Channel`). The finer three-segment split adds information, but it is less stable.
-- K-Means works best with roughly round, similar-sized groups, and the log transform changes what "similar" means (a 10 times difference counts the same at any level).
-- 440 customers from one distributor, and an older dataset (its references date from 2011 to 2013), so the conclusions may not hold for other businesses or for current customers.
-
-**Future work**
-
-- Cluster separately on the budget *shares* (mix) and on total spending (size), because one of the finer clusters seems to be mostly a size effect.
-- Test whether the results change when the 42 customers with outlier values are removed.
-
----
-
 ## Repository Structure
 
 ```text
@@ -187,6 +170,23 @@ Open `Customer_Segmentation_with_Clustering.ipynb`, select a Python kernel with 
 - **Scikit-learn:** scaling, K-Means, hierarchical clustering, PCA, t-SNE and evaluation metrics.
 - **SciPy:** dendrogram and linkage.
 - **Jupyter Notebook:** analysis and documentation.
+
+---
+
+## Limitations and Future Work
+
+**Limitations**
+
+- The structure is weak: silhouette scores are 0.29 or lower, and the customers form a continuous cloud. The segments are a way of cutting the data, and other reasonable choices could draw the lines differently.
+- The data only has annual spending on six categories. There is no information on margins, order frequency, time trends or why customers buy, so the business actions are hypotheses to test, not proven recommendations.
+- The two-segment solution partly restates the known sales channel (ARI 0.514 with `Channel`). The finer three-segment split adds information, but it is less stable.
+- K-Means works best with roughly round, similar-sized groups, and the log transform changes what "similar" means (a 10 times difference counts the same at any level).
+- 440 customers from one distributor, and an older dataset (its references date from 2011 to 2013), so the conclusions may not hold for other businesses or for current customers.
+
+**Future work**
+
+- Cluster separately on the budget *shares* (mix) and on total spending (size), because one of the finer clusters seems to be mostly a size effect.
+- Test whether the results change when the 42 customers with outlier values are removed.
 
 ---
 
