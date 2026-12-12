@@ -18,7 +18,7 @@ Grouping wholesale customers by how they spend across product categories, checki
 
 ---
 
-## Project Overview
+## Project Description
 
 **Goal:** group wholesale customers into segments based on how they spend, describe each segment in plain language, and propose a business action for each one.
 
@@ -41,7 +41,7 @@ Grouping wholesale customers by how they spend across product categories, checki
 
 ---
 
-## Data
+## Data Source
 
 | Field | Detail |
 |---|---|
@@ -49,6 +49,7 @@ Grouping wholesale customers by how they spend across product categories, checki
 | Records | 440 customers, 8 columns |
 | Quality | No missing values, no duplicated rows, no zeros in the spending columns |
 | File | `data/wholesale_customers.csv` |
+| Format | CSV |
 
 | Column | Meaning |
 |---|---|
