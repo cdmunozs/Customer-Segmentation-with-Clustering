@@ -170,7 +170,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn scipy ipykernel
 ### Run the notebook
 
 ```bash
-git clone <your-repository-url>
+git clone (https://github.com/cdmunozs/Customer-Segmentation-with-Clustering)
 cd "Customer Segmentation"
 ```
 
